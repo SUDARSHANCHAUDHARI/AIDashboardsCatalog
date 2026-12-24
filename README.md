@@ -1,6 +1,6 @@
 # AI Dashboards Catalog
 
-Private umbrella catalog for the **2** repositories in the SudarshanTechLabs **AI Dashboards** category.
+Private umbrella catalog for the **4** repositories in the SudarshanTechLabs **AI Dashboards** category.
 
 ## Repositories
 
@@ -8,6 +8,8 @@ Private umbrella catalog for the **2** repositories in the SudarshanTechLabs **A
 |---|---|---|---|
 | [ClaudeCodeHTMLDashboard](https://github.com/SUDARSHANCHAUDHARI/ClaudeCodeHTMLDashboard) | Self-contained HTML dashboards for the SudarshanTechLabs Android portfolio, auto-generated from Claude Code activity — portfolio health, releases, repo hygiene, token usage, test coverage, skills browser and ~50 more views. | HTML | Private |
 | [CodexHTMLDashboard](https://github.com/SUDARSHANCHAUDHARI/CodexHTMLDashboard) | Self-contained HTML dashboards mirroring developer activity from the OpenAI Codex CLI — portfolio, releases, repo health, token usage and more, generated via CodexConfig and snapshotted here. | HTML | Private |
+| [EvalTrendBoard](https://github.com/SUDARSHANCHAUDHARI/EvalTrendBoard) | Turn eval run results into one static dashboard with pass-rate trends, regressions and flaky cases. | HTML | Private |
+| [HookAuditBoard](https://github.com/SUDARSHANCHAUDHARI/HookAuditBoard) | See which Claude Code hooks fired, allowed, warned or blocked, in one static dashboard. | HTML | Private |
 
 ## Catalog policy
 
