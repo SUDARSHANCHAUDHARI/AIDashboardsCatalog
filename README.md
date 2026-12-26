@@ -1,6 +1,8 @@
 # AI Dashboards Catalog
 
-Private umbrella catalog for the **4** repositories in the SudarshanTechLabs **AI Dashboards** category.
+Catalog of the **4** repositories in the SudarshanTechLabs **AI Dashboards** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
